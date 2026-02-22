@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>B7 DICAS</title>
+
+<style>
+body{
+    margin:0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg,#000,#1a1a1a);
+    color:white;
+    text-align:center;
+}
+
+#login{
+    position:fixed;
+    width:100%;
+    height:100%;
+    background:#000;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+}
+
+input{
+    padding:10px;
+    border-radius:8px;
+    border:none;
+    margin:10px;
+    text-align:center;
+}
+
+button{
+    background:red;
+    border:none;
+    padding:12px 20px;
+    color:white;
+    border-radius:8px;
+    cursor:pointer;
+    margin:10px;
+    font-weight:bold;
+}
+
+#conteudo{
+    display:none;
+    padding:20px;
+}
+
+.dica{
+    display:none;
+    margin:20px auto;
+    padding:20px;
+    max-width:900px;
+    background:#1f1f1f;
+    border-radius:12px;
+    text-align:left;
+    box-shadow:0 0 15px red;
+}
+
+h2{color:#ff4444;}
+h3{color:#ff7777;}
+
+.whatsapp-btn{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    background:#25D366;
+    color:white;
+    padding:15px 20px;
+    border-radius:50px;
+    font-weight:bold;
+    text-decoration:none;
+    box-shadow:0 0 15px #25D366;
+}
+</style>
+</head>
+<body>
+
+<div id="login">
+    <h2>🔐 Acesso Restrito - B7 DICAS</h2>
+    <input type="password" id="keyInput" placeholder="Digite sua key">
+    <button onclick="verificarKey()">Entrar</button>
+    <p id="mensagem" style="color:red;"></p>
+</div>
+
+<div id="conteudo">
+<h1>B7 DICAS 🔥</h1>
+<p>Dicas avançadas para dominar o Free Fire 👑</p>
+
+<button onclick="mostrar('rush')">💥 Dicas de Rush</button>
+<button onclick="mostrar('cura')">💚 Dicas de Cura</button>
+<button onclick="mostrar('gas')">🔥 Full Gás</button>
+
+<!-- ================= RUSH ================= -->
+<div id="rush" class="dica">
+<h2>💥 DICAS DE RUSH</h2>
+
+<h3>🎯 Escolhe personagem certo</h3>
+OSCAR – Dá um impulso que destrói paredes de gelo, empurra o inimigo e causa dano pelo impacto.<br>
+XTREMA – Obtém pontos de escudo temporários. Cada oponente derrubado renova os pontos.<br><br>
+
+<h3>🔫 Armas para rush</h3>
+MP5 – Derrete no curto alcance.<br>
+M590 – Dois tiros bem dados e já era.<br>
+MAG-7 – Muito forte no rush rápido.<br>
+Sempre anda com SMG ou escopeta + arma média distância.<br><br>
+
+<h3>🧠 Rush inteligente</h3>
+Nunca rush sozinho contra squad fechado.<br>
+Usa granada para forçar o inimigo sair da capa.<br>
+Sempre coloca gel rápido antes da troca.<br><br>
+
+<h3>⚡ Movimentação</h3>
+Pula + agacha para dificultar HS.<br>
+Abre capa e já puxa pro lado.<br>
+Não fica parado trocando tiro.<br><br>
+
+<h3>🎧 Usa fone</h3>
+Escutar passo faz diferença absurda.
+</div>
+
+<!-- ================= CURA ================= -->
+<div id="cura" class="dica">
+<h2>💚 DICAS DE CURA</h2>
+
+<h3>🎯 Função do curandeiro</h3>
+Curar na hora certa.<br>
+Proteger o time.<br>
+Reviver rápido.<br>
+Controlar a troca de tiros.<br><br>
+
+<h3>🧑‍⚕️ Melhores personagens</h3>
+Kassie – Vínculo de cura e restaura vida para ambos.<br>
+Olivia – Aumenta e distribui o valor de cura.<br>
+Thiva – Revive aliados mais rápido.<br>
+Kapella – Aumenta cura e suporte.<br>
+Combinação forte: Kassie + Kapella + Thiva + Olivia.<br><br>
+
+<h3>🛡️ Equipamento</h3>
+Kit médico.<br>
+Inalador.<br>
+Parede de gel (muitas!).<br><br>
+
+<h3>❤️ Hora certa de curar</h3>
+Não use habilidade cedo demais.<br>
+Espere troca intensa.<br>
+Use gelo + habilidade para curar com segurança.<br><br>
+
+<h3>🧠 Mentalidade</h3>
+Manter o time vivo é prioridade.<br>
+Comunicação é essencial.
+</div>
+
+<!-- ================= FULL GÁS ================= -->
+<div id="gas" class="dica">
+<h2>🔥 FULL GÁS PROFISSIONAL</h2>
+
+<h3>👑 Elite Passiva Estratégica</h3>
+Habilidade: Passiva<br><br>
+
+⚡ Misha – Mestre dos Veículos<br>
+💉 Olivia – Suporte de Elite<br>
+🍔 Maxim – Recuperação Rápida<br>
+💰 Suzy – Rainha das Fichas<br><br>
+
+<h3>🗺️ Zonas de Domínio</h3>
+🥇 Keraton – Campo de Alta Ação<br>
+🥈 Riverside – Rotação Inteligente<br>
+🥉 Graveyard – Sobrevivência Estratégica<br><br>
+
+<h3>🎒 Recursos do Full Gás</h3>
+💰 Lojinha – Base de Equipamentos<br>
+🚁 Drone de Cura – Suporte no Gás<br><br>
+
+<h3>💣🔥 Estratégia Full Gás Profissional</h3>
+Um Full gás só pode começar a salvar quando a primeira zona começa.<br>
+Sempre sair do gás de vez enquanto.<br>
+A zona tem nível, quando aumenta você leva mais dano.<br>
+Quando for salvar seja rápido pra n morre.<br>
+Um Full gás precisa ter noção de onde tá passando.<br>
+Local muito pequeno n é recomendado passar, apenas quando tiver ciente que n tem ninguém ali.<br>
+Melhores carros: 🚙 Jipe e 🏍️ Moto, menos chances de morre.
+</div>
+
+</div>
+
+<a class="whatsapp-btn"
+href="https://wa.me/5519989660565?text=Olá%20quero%20adquirir%20a%20key%20do%20B7%20DICAS"
+target="_blank">
+📲 Clique aqui para adquirir a key
+</a>
+
+<script>
+function verificarKey(){
+    var keyCorreta = "B7-66630";
+    var keyDigitada = document.getElementById("keyInput").value;
+
+    if(keyDigitada === keyCorreta){
+        document.getElementById("login").style.display="none";
+        document.getElementById("conteudo").style.display="block";
+    } else {
+        document.getElementById("mensagem").innerText="❌ Key incorreta!";
+    }
+}
+
+function mostrar(id){
+    var secoes = document.getElementsByClassName("dica");
+    for (var i = 0; i < secoes.length; i++) {
+        secoes[i].style.display = "none";
+    }
+    document.getElementById(id).style.display="block";
+}
+</script>
+
+</body>
+  </html>
